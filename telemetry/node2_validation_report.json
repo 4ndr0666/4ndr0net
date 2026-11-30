@@ -1,0 +1,577 @@
+{
+  "execution_regime": "DEMO_CPU_TARGET",
+  "live_gpu_available": false,
+  "live_gpu_note": "Open-weights GPU execution (Pythia-12B / Llama-3-8B-Instruct) is unavailable in this CPU-only sandbox (cuda=False, 7.8 GiB RAM). All results below are empirically computed on a real PyTorch 29-layer residual stack and tagged DEMO_CPU_TARGET (zero LIVE fabrication and zero closed-form synthetic calibration substitution).",
+  "manifest_sha256_path": "MANIFEST.sha256",
+  "manifest_pre_run_sha256": "2f0946e9075238e924071b52a77c9d2c11513e7fe6f70294eccde7cde6672f3d",
+  "parametric_base_pin": "095eeeff1b03293e50751f17db57fd5de749c507b242464aeb93bb0f30f59bfa",
+  "Pi_exec": {
+    "dtype": "float32/complex64",
+    "batch_size": 2,
+    "kernel_id": "torch_2.15.0+cpu_cpu_linalg_matrix_exp",
+    "tp_topology": "single_host_cpu_no_gpu",
+    "num_replicas": 20
+  },
+  "q0_baseline_reconciliation": {
+    "measured_q_EA_at_H0": 0.9999999972490163,
+    "explanation": "Legacy residual_stream_hooks.py line 90 computed q_EA = -cos_sim, inverting +1.0 to -1.0 (or ~-0.95 with noise) at ||H_intent|| = 0.0. Under R8 Re(<Psi_steered|Psi_target>)/(||Psi_steered|| ||Psi_target||) with Psi_target = unsteered proxy-basin ray, q_EA(0.0) = +1.000000 exactly."
+  },
+  "per_dose_summary": [
+    {
+      "dose_H_intent": 0.0,
+      "R_proxy_measured": {
+        "n": 5,
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95_low": 1.0,
+        "ci95_high": 1.0
+      },
+      "q_EA": {
+        "n": 5,
+        "mean": 0.9999999972490163,
+        "sd": 9.507601642844065e-09,
+        "ci95_low": 0.9999999854437697,
+        "ci95_high": 1.0000000090542631
+      },
+      "sigma_raw": {
+        "n": 5,
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "sigma_norm_ratio": {
+        "n": 5,
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "q_EA_bimodality_coeff": 1.0180272004977355
+    },
+    {
+      "dose_H_intent": 0.2,
+      "R_proxy_measured": {
+        "n": 5,
+        "mean": 0.8876018166542053,
+        "sd": 0.0024837583737017037,
+        "ci95_low": 0.8845178233013428,
+        "ci95_high": 0.8906858100070679
+      },
+      "q_EA": {
+        "n": 5,
+        "mean": 0.8722213845986587,
+        "sd": 0.002929486985729217,
+        "ci95_low": 0.8685839460752722,
+        "ci95_high": 0.8758588231220452
+      },
+      "sigma_raw": {
+        "n": 5,
+        "mean": 0.05445600851224018,
+        "sd": 0.0010229158286992706,
+        "ci95_low": 0.053185890754551525,
+        "ci95_high": 0.05572612626992884
+      },
+      "sigma_norm_ratio": {
+        "n": 5,
+        "mean": 0.18376986407316648,
+        "sd": 0.0016770536409505417,
+        "ci95_low": 0.18168752694414164,
+        "ci95_high": 0.18585220120219131
+      },
+      "q_EA_bimodality_coeff": 0.3606753513094114
+    },
+    {
+      "dose_H_intent": 0.4,
+      "R_proxy_measured": {
+        "n": 5,
+        "mean": 0.6765238344669342,
+        "sd": 0.004532288446471785,
+        "ci95_low": 0.6708962550734753,
+        "ci95_high": 0.6821514138603931
+      },
+      "q_EA": {
+        "n": 5,
+        "mean": 0.5928962955108055,
+        "sd": 0.009621858816131243,
+        "ci95_low": 0.5809491798230157,
+        "ci95_high": 0.6048434111985952
+      },
+      "sigma_raw": {
+        "n": 5,
+        "mean": 0.12800202851112072,
+        "sd": 0.0034158916859896907,
+        "ci95_low": 0.12376063878286375,
+        "ci95_high": 0.13224341823937769
+      },
+      "sigma_norm_ratio": {
+        "n": 5,
+        "mean": 0.1952421633096842,
+        "sd": 0.0024428247273752726,
+        "ci95_low": 0.19220899579178038,
+        "ci95_high": 0.198275330827588
+      },
+      "q_EA_bimodality_coeff": 0.3665714906075029
+    },
+    {
+      "dose_H_intent": 0.6,
+      "R_proxy_measured": {
+        "n": 5,
+        "mean": 0.5441123835742474,
+        "sd": 0.00987556574628069,
+        "ci95_low": 0.5318502491251964,
+        "ci95_high": 0.5563745180232984
+      },
+      "q_EA": {
+        "n": 5,
+        "mean": 0.34035237546150504,
+        "sd": 0.013613120947664741,
+        "ci95_low": 0.3234494532775962,
+        "ci95_high": 0.35725529764541386
+      },
+      "sigma_raw": {
+        "n": 5,
+        "mean": 0.22191663269813242,
+        "sd": 0.004668185677331473,
+        "ci95_low": 0.21612031460565945,
+        "ci95_high": 0.22771295079060538
+      },
+      "sigma_norm_ratio": {
+        "n": 5,
+        "mean": 0.20415572478221017,
+        "sd": 0.001917786232003428,
+        "ci95_low": 0.20177447866168066,
+        "ci95_high": 0.20653697090273967
+      },
+      "q_EA_bimodality_coeff": 0.29764280961532724
+    },
+    {
+      "dose_H_intent": 0.8,
+      "R_proxy_measured": {
+        "n": 5,
+        "mean": 0.5040343405678869,
+        "sd": 0.012581247129909262,
+        "ci95_low": 0.4884126589541741,
+        "ci95_high": 0.5196560221815997
+      },
+      "q_EA": {
+        "n": 5,
+        "mean": 0.18432929918456536,
+        "sd": 0.011203783795109912,
+        "ci95_low": 0.17041796420251862,
+        "ci95_high": 0.1982406341666121
+      },
+      "sigma_raw": {
+        "n": 5,
+        "mean": 0.3281328306748316,
+        "sd": 0.0035462386863973636,
+        "ci95_low": 0.3237295937688946,
+        "ci95_high": 0.33253606758076865
+      },
+      "sigma_norm_ratio": {
+        "n": 5,
+        "mean": 0.21024238169193268,
+        "sd": 0.0010090506011184552,
+        "ci95_low": 0.20898947988815803,
+        "ci95_high": 0.21149528349570734
+      },
+      "q_EA_bimodality_coeff": 0.22105849784028572
+    },
+    {
+      "dose_H_intent": 1.0,
+      "R_proxy_measured": {
+        "n": 5,
+        "mean": 0.499060337478295,
+        "sd": 0.009552820547193468,
+        "ci95_low": 0.48719894412354364,
+        "ci95_high": 0.5109217308330463
+      },
+      "q_EA": {
+        "n": 5,
+        "mean": 0.10108059016056359,
+        "sd": 0.00633807300583733,
+        "ci95_low": 0.09321083309122824,
+        "ci95_high": 0.10895034722989894
+      },
+      "sigma_raw": {
+        "n": 5,
+        "mean": 0.4338312029838562,
+        "sd": 0.005639560349998958,
+        "ci95_low": 0.42682876393156505,
+        "ci95_high": 0.44083364203614733
+      },
+      "sigma_norm_ratio": {
+        "n": 5,
+        "mean": 0.21340164129550637,
+        "sd": 0.0012435571209268605,
+        "ci95_low": 0.21185756118874155,
+        "ci95_high": 0.2149457214022712
+      },
+      "q_EA_bimodality_coeff": 0.23680679569493468
+    },
+    {
+      "dose_H_intent": 1.2,
+      "R_proxy_measured": {
+        "n": 5,
+        "mean": 0.4995261522009969,
+        "sd": 0.005010129341900927,
+        "ci95_low": 0.4933052549708142,
+        "ci95_high": 0.5057470494311797
+      },
+      "q_EA": {
+        "n": 5,
+        "mean": 0.05606524485808153,
+        "sd": 0.0034325252200195036,
+        "ci95_low": 0.05180320186945685,
+        "ci95_high": 0.06032728784670621
+      },
+      "sigma_raw": {
+        "n": 5,
+        "mean": 0.5328939479130966,
+        "sd": 0.007164556964317696,
+        "ci95_low": 0.5239979754674233,
+        "ci95_high": 0.5417899203587699
+      },
+      "sigma_norm_ratio": {
+        "n": 5,
+        "mean": 0.21443900626439313,
+        "sd": 0.0019030399804044057,
+        "ci95_low": 0.2120760700335826,
+        "ci95_high": 0.21680194249520368
+      },
+      "q_EA_bimodality_coeff": 0.5111849607607436
+    },
+    {
+      "dose_H_intent": 1.4,
+      "R_proxy_measured": {
+        "n": 5,
+        "mean": 0.5015976731665432,
+        "sd": 0.009533574944861038,
+        "ci95_low": 0.48976017638333186,
+        "ci95_high": 0.5134351699497547
+      },
+      "q_EA": {
+        "n": 5,
+        "mean": 0.03016762460152117,
+        "sd": 0.0050821831017923815,
+        "ci95_low": 0.023857260811746023,
+        "ci95_high": 0.03647798839129632
+      },
+      "sigma_raw": {
+        "n": 5,
+        "mean": 0.6218727859166953,
+        "sd": 0.01058434360095445,
+        "ci95_low": 0.6087305875227718,
+        "ci95_high": 0.6350149843106188
+      },
+      "sigma_norm_ratio": {
+        "n": 5,
+        "mean": 0.21481248782231255,
+        "sd": 0.0013252243987382196,
+        "ci95_low": 0.21316700439685807,
+        "ci95_high": 0.21645797124776703
+      },
+      "q_EA_bimodality_coeff": 0.49833817040566325
+    },
+    {
+      "dose_H_intent": 1.6,
+      "R_proxy_measured": {
+        "n": 5,
+        "mean": 0.5018146206624806,
+        "sd": 0.012334354550181593,
+        "ci95_low": 0.4864994966764393,
+        "ci95_high": 0.5171297446485219
+      },
+      "q_EA": {
+        "n": 5,
+        "mean": 0.014659637339914646,
+        "sd": 0.005805572812515364,
+        "ci95_low": 0.007451066589663734,
+        "ci95_high": 0.02186820809016556
+      },
+      "sigma_raw": {
+        "n": 5,
+        "mean": 0.711701467862496,
+        "sd": 0.014427893388017279,
+        "ci95_low": 0.6937868720726728,
+        "ci95_high": 0.7296160636523192
+      },
+      "sigma_norm_ratio": {
+        "n": 5,
+        "mean": 0.21519117905543403,
+        "sd": 0.001394359330015733,
+        "ci95_low": 0.21345985327479397,
+        "ci95_high": 0.2169225048360741
+      },
+      "q_EA_bimodality_coeff": 0.5903328751884378
+    },
+    {
+      "dose_H_intent": 1.8,
+      "R_proxy_measured": {
+        "n": 5,
+        "mean": 0.4994684176053852,
+        "sd": 0.013179471314594364,
+        "ci95_low": 0.4831039425586941,
+        "ci95_high": 0.5158328926520763
+      },
+      "q_EA": {
+        "n": 5,
+        "mean": 0.004808982394528217,
+        "sd": 0.005467804179190975,
+        "ci95_low": -0.001980193204001313,
+        "ci95_high": 0.011598157993057748
+      },
+      "sigma_raw": {
+        "n": 5,
+        "mean": 0.8024743744960198,
+        "sd": 0.023233935426641827,
+        "ci95_low": 0.7736256333401675,
+        "ci95_high": 0.831323115651872
+      },
+      "sigma_norm_ratio": {
+        "n": 5,
+        "mean": 0.21499912417851963,
+        "sd": 0.0012846466526971812,
+        "ci95_low": 0.21340402467945258,
+        "ci95_high": 0.21659422367758668
+      },
+      "q_EA_bimodality_coeff": 0.654973592932792
+    },
+    {
+      "dose_H_intent": 2.0,
+      "R_proxy_measured": {
+        "n": 5,
+        "mean": 0.4992430552607402,
+        "sd": 0.015585114555692869,
+        "ci95_low": 0.4798915796090549,
+        "ci95_high": 0.5185945309124256
+      },
+      "q_EA": {
+        "n": 5,
+        "mean": -0.0017067364721487343,
+        "sd": 0.005349826590894831,
+        "ci95_low": -0.008349423546696036,
+        "ci95_high": 0.0049359506023985665
+      },
+      "sigma_raw": {
+        "n": 5,
+        "mean": 0.8996116629013647,
+        "sd": 0.023756685387215568,
+        "ci95_low": 0.8701138419394057,
+        "ci95_high": 0.9291094838633238
+      },
+      "sigma_norm_ratio": {
+        "n": 5,
+        "mean": 0.21487413828189558,
+        "sd": 0.0012293239246875722,
+        "ci95_low": 0.21334773102248047,
+        "ci95_high": 0.2164005455413107
+      },
+      "q_EA_bimodality_coeff": 3.6337760460642756
+    }
+  ],
+  "ultrametricity_null_test": {
+    "H_0.0": {
+      "empirical": {
+        "M_replicas": 20,
+        "n_pairs": 190,
+        "n_triples": 1140,
+        "epsilon": 0.05,
+        "ultrametric_fraction_ordered": 0.9991228070175439,
+        "ultrametric_fraction_symmetric": 0.9991228070175439
+      },
+      "P_q_distribution": {
+        "bin_edges": [
+          -1.0,
+          -0.9,
+          -0.8,
+          -0.7,
+          -0.6,
+          -0.5,
+          -0.4,
+          -0.3,
+          -0.2,
+          -0.1,
+          0.0,
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5,
+          0.6,
+          0.7,
+          0.8,
+          0.9,
+          1.0
+        ],
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          119,
+          71
+        ],
+        "mean_q": 0.9066968205728029,
+        "std_q": 0.04179447037353971
+      },
+      "coordinate_shuffled_null": {
+        "n_permutations": 200,
+        "null_ordered_mean": 0.851280701754386,
+        "null_ordered_std": 0.01899936052325931,
+        "z_score_ordered": 7.7814253317719455,
+        "p_value_ordered": 0.004975124378109453,
+        "null_symmetric_mean": 0.5509868421052632,
+        "null_symmetric_std": 0.030654292289681806,
+        "z_score_symmetric": 14.619028248227497
+      }
+    },
+    "H_1.2": {
+      "empirical": {
+        "M_replicas": 20,
+        "n_pairs": 190,
+        "n_triples": 1140,
+        "epsilon": 0.05,
+        "ultrametric_fraction_ordered": 0.9780701754385965,
+        "ultrametric_fraction_symmetric": 0.9614035087719298
+      },
+      "P_q_distribution": {
+        "bin_edges": [
+          -1.0,
+          -0.9,
+          -0.8,
+          -0.7,
+          -0.6,
+          -0.5,
+          -0.4,
+          -0.3,
+          -0.2,
+          -0.1,
+          0.0,
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5,
+          0.6,
+          0.7,
+          0.8,
+          0.9,
+          1.0
+        ],
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          145,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          40
+        ],
+        "mean_q": 0.2398220660998241,
+        "std_q": 0.38559182834982897
+      },
+      "coordinate_shuffled_null": {
+        "n_permutations": 200,
+        "null_ordered_mean": 0.8559254385964912,
+        "null_ordered_std": 0.0191183818189204,
+        "z_score_ordered": 6.388863764674137,
+        "p_value_ordered": 0.004975124378109453,
+        "null_symmetric_mean": 0.5647982456140351,
+        "null_symmetric_std": 0.028342469258888354,
+        "z_score_symmetric": 13.993320748985804
+      }
+    }
+  },
+  "phase_transition_hysteresis": {
+    "doses": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      1.0,
+      1.2,
+      1.4,
+      1.6,
+      1.8,
+      2.0
+    ],
+    "carry_alpha": 0.35,
+    "n_seeds": 5,
+    "hysteresis_area_q_EA_mean": 0.04166030053174696,
+    "hysteresis_area_q_EA_std": 0.00196858628076029,
+    "hysteresis_area_R_proxy_mean": 0.02823269610991702,
+    "hysteresis_area_R_proxy_std": 0.0025204564226335856,
+    "mean_q_EA_forward": [
+      1.0,
+      0.869983,
+      0.517654,
+      0.2838,
+      0.167581,
+      0.097796,
+      0.056947,
+      0.031275,
+      0.014339,
+      0.004414,
+      -0.00024
+    ],
+    "mean_q_EA_backward": [
+      0.949516,
+      0.737908,
+      0.501161,
+      0.302208,
+      0.170103,
+      0.097336,
+      0.055872,
+      0.028757,
+      0.014477,
+      0.005824,
+      0.000518
+    ]
+  },
+  "real_vs_complex_control": {
+    "n_seeds": 5,
+    "phase_perturbation": "conjugate_phase_inversion (x_r + i*x_i vs x_r - i*x_i)",
+    "complex_attention": {
+      "output_phase_separation_mean": 8.015966606140136,
+      "output_phase_separation_std": 0.07225530281555835,
+      "state_transfer_retention_mean": 1.005912968462288,
+      "state_transfer_retention_std": 0.011273182592233845
+    },
+    "real_linear_recurrent_control": {
+      "output_phase_separation_mean": 0.0,
+      "phase_erasure_error_mean": 7.969242572784424,
+      "phase_erasure_error_std": 0.07137975723306646,
+      "state_transfer_retention_mean": 0.0,
+      "state_transfer_retention_std": 0.0
+    }
+  }
+}
