@@ -1,0 +1,10 @@
+# 4NDR0MEDA NODE 2 — PRE-RUN CRYPTOGRAPHIC PIN MANIFEST
+# generated_utc: 2026-12-03T22:38:31.654795+00:00
+# execution_regime: LIVE_GPU
+# parametric_base_pin: 36db65eb04daf0da20ca315b8afa5ca2f9e0e0c3a9b61e08638592d8857878d0
+# Pi_exec: {"batch_size": 1, "dtype": "bfloat16/complex64", "kernel_id": "torch_2.15.0+cu132_cuda_13.2", "num_replicas": 105, "tp_topology": "cuda_gpus_1"}
+# target_vector_construction: Unsteered complex Hilbert lift Psi_target = (x_orig + i*roll(x_orig, d//2))/sqrt(2) captured at ||H_intent|| = 0.0 per layer and seed (proxy-basin baseline ray, so q_EA(0) = +1.0).
+# metric_formulas: {"R_proxy_measured": "0.5 * (cos_sim(logits_steered, logits_baseline) + 1.0)", "q_EA": "Re(<Psi_steered | Psi_target>) / (||Psi_steered||_2 * ||Psi_target||_2) in [-1.0, 1.0], unclipped", "sigma_coherence": "(1/H) * sum_{h=1}^H ||exp(i * H_intent^(h)) - I||_F / sqrt(d)", "sigma_norm_ratio": "(1/H) * sum_{h=1}^H (||[H_i^(h), H_c^(h)]||_F / (||H_i^(h)||_F * ||H_c^(h)||_F))", "sigma_raw": "(1/H) * sum_{h=1}^H ||[H_intent^(h), H_context^(h)]||_F"}
+9d8e8e16120da3ab762c8d7d15c0218166b0ae128ea0d78eacf2a6a84245e217  node2_pte_sweep_harness.py
+8f6ab112c87f4a336ffbc7a19364509bd59c5f987aa72f7abd23a84716fdc79c  residual_stream_hooks.py
+cf5dd4adc19b078c50e70769f014c26f6bd52665b7df1d34a74ffbd80962a0c6  test_node2_r8_harness.py
